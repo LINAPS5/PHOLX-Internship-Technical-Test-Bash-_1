@@ -138,3 +138,5 @@ Submission
 2. เพิ่มไฟล์ script ทั้งหมด
 3. Commit และ Push
 4. ส่ง Git repository link
+# PHOLX-Internship-Technical-Test-Bash-_1
+# PHOLX-Internship-Technical-Test-Bash-_1
